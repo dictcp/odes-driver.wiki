@@ -12,6 +12,10 @@ docker run \
 -p 9200:9200 -p 9600:9600 \
 -e "discovery.type=single-node" -e "opendistro_security.disabled=true" amazon/opendistro-for-elasticsearch:0.9.0
 ```
+- test SQL API
+```
+http -j -v http://127.0.0.1:9200/_opendistro/_sql sql=="select count(*) from a where v=1"
+```
 
 clojure quick catch-up
 ----
